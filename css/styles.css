@@ -1,0 +1,184 @@
+
+/* Basic reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Overall page appearance */
+body {
+    background-color: #121212;
+    color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1b1b1b, #252525);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem;
+    border-bottom: 3px solid #39ff14;
+}
+
+/* Main heading */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Header tagline */
+header p {
+    color: #bdbdbd;
+    font-size: 1.1rem;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+/* Navigation links */
+nav a {
+    display: inline-block;
+    color: #39ff14;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.6rem 1.2rem;
+    border: 2px solid #39ff14;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Navigation hover effect */
+nav a:hover {
+    background-color: #39ff14;
+    color: #121212;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+/* Sections */
+section {
+    background-color: #747373;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    border: 1px solid #333333;
+}
+
+/* Section headings */
+h2 {
+    color: #0b3903;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 1rem;
+}
+
+/* Lists */
+section ul {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+section li {
+    margin-bottom: 0.5rem;
+}
+
+/* Strong text */
+strong {
+    color: #0b3903;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Image captions */
+figcaption {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+figure {
+    margin: 1.5rem 0;
+}
+
+/* Footer */
+footer {
+    background-color: #1b1b1b;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 2px solid #39ff14;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Calculator */
+.calculator {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 500px;
+    margin-top: 1.5rem;
+}
+
+/* Calculator labels */
+.calculator label {
+    font-weight: bold;
+    color: #eeeeee;
+}
+
+/* Input fields and dropdown */
+.calculator input,
+.calculator select {
+    padding: 0.8rem;
+    background-color: #121212;
+    color: #eeeeee;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* Calculate button */
+.calculator button {
+    padding: 0.9rem;
+    background-color: #39ff14;
+    color: #121212;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+.calculator button:hover {
+    background-color: #2dcc10;
+}
